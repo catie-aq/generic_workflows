@@ -115,7 +115,7 @@ jobs:
           BEFORE: ${{ steps.deploy.outputs.revision }}
           # Logs des conteneurs masqués pour un dépôt public : les logs Actions y sont publics.
           SHOW_LOGS: ${{ github.event.repository.private == true }}
-          KUBECTL_VERSION: v1.29.15
+          KUBECTL_VERSION: v1.35.12
           LOG_LINES: "50"
         shell: bash
         run: |
